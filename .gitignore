@@ -1,0 +1,6 @@
+﻿dist/
+bridge/progress.json
+bridge/*.pid
+bridge/*.log
+bridge/stop.request
+
