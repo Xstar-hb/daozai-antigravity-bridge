@@ -13,7 +13,7 @@
 
 本机需已安装 **Node.js 18 或更高版本**，零第三方依赖。
 
-1. 从 Releases 下载 `AntigravityMonitor-Bridge-1.0.1-Windows.zip` 并解压到固定目录（如 `D:\Daozai\antigravity-bridge\`）。
+1. 从 Releases 下载 `AntigravityMonitor-Bridge-1.0.2-Windows.zip` 并解压到固定目录（如 `D:\Daozai\antigravity-bridge\`）。
 2. 双击 `bridge\setup-bridge.cmd`（纯 `node.exe` 启动，默认仅输出状态与数字、**默认不配置开机自启**），脚本会后台启动桥接并把 `progress.json` 路径复制到剪贴板。
 3. 在岛仔「设置 → Antigravity 任务监控 → 授权数据源」选择该 `progress.json`（按 `Ctrl+V` 粘贴路径）。
 
